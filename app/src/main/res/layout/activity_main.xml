@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#316FB6"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+
+    <Button
+        android:id="@+id/button_configuracao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/config_txt" />
+
+    <Button
+        android:id="@+id/button_sobre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/about_txt" />
+
+    <Button
+        android:id="@+id/button_sair"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/exit_txt" />
+
+    <LinearLayout
+        android:layout_width="267dp"
+        android:layout_height="match_parent">
+
+        <Button
+            android:id="@+id/button_jogo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/jogo_txt" />
+    </LinearLayout>
+
+</LinearLayout>

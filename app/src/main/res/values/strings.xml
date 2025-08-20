@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="config_txt">Configuração</string>
+    <string name="about_txt">sobre</string>
+    <string name="exit_txt">Sair</string>
+    <string name="jogo_txt">jogo</string>
+</resources>
